@@ -36,4 +36,4 @@ This GitHub is my **Content & Strategy Vault**:
 
 ## Let’s Connect
 
-LinkedIn: (Add your link)
+LinkedIn: https://www.linkedin.com/in/ankurmehrol/
