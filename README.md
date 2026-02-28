@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Ankur
 
-<!--
-**ankurmehrol/ankurmehrol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I help Finance Professionals, Wealth Advisors, and Founders build authority through strategic content and personal branding.
 
-Here are some ideas to get you started:
+## What I Do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• LinkedIn Personal Branding for Finance Professionals  
+• Thought Leadership Content Strategy  
+• Authority Positioning for Wealth Management Firms  
+• Content Systems for Consistent Visibility  
+
+## Who I Work With
+
+- Wealth Managers  
+- Financial Advisors  
+- Investment Professionals  
+- Finance Founders  
+- High-ticket B2B Service Providers  
+
+## What You’ll Find Here
+
+This GitHub is my **Content & Strategy Vault**:
+
+- LinkedIn Content Frameworks  
+- Authority Building Systems  
+- Content Templates  
+- Lead Generation Playbooks  
+- Personal Brand Positioning Guides  
+
+## Focus Areas
+
+- Executive Visibility  
+- High-Trust Content Systems  
+- B2B Personal Branding  
+- Authority Marketing  
+
+## Let’s Connect
+
+LinkedIn: (Add your link)
